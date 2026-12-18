@@ -1,0 +1,18 @@
+# Versions used in the study (Python 3.10, conda environment)
+numpy==2.1.2
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.3
+opencv-python==4.12.0.88
+torch==2.7.1          # CUDA 11.8 build
+torchvision==0.22.1
+openpyxl==3.1.5
+matplotlib==3.10.7
+ImageHash==4.3.2
+Pillow==11.3.0
+tqdm==4.67.3
+scikit-image
+requests
+hydra-core            # MedSAM-2 dependency
+omegaconf             # MedSAM-2 dependency
+# MedSAM-2: install from https://github.com/bowang-lab/MedSAM2 (not included in this repository)
